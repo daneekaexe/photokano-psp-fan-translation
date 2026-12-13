@@ -1,10 +1,8 @@
-# Fan translation for PhotoKano (PSP)
+# PhotoKano PSP: Fansub Edition
 
 An unofficial, AI-assisted English patch for the original PSP game, in an old-school anime fansub style.
 
-## Download
-
-Get the xdelta patch from [Releases](../../releases). No game files are included.
+**[Download Public Beta 1](https://github.com/daneekaexe/photokano-psp-fansub-edition/releases/tag/v0.1.0-beta.1)** · Xdelta patch only. No game files included.
 
 ## What’s translated
 
@@ -12,8 +10,19 @@ Story dialogue and choices, menus, graphical UI, and hints. The original Japanes
 
 ## How to patch
 
-In your xdelta patcher, select your clean Japanese PSP ISO (**ULJS-00378, v1.03**) as the source, then apply the downloaded patch to a new ISO.
+Use a clean Japanese PSP ISO: **ULJS-00378, v1.03**.  
+[Reference SHA‑1](https://titlescreen.org/release/rw21df03/photokano): `af4a5624ef467328866b8998bdc968c50ac2e574`
 
-**Public beta:** Not all routes have been playtested. Report issues with the scene, platform, and a screenshot if possible.
+In your xdelta patcher, select the clean ISO as the **source** and save the result as a new ISO. Or use `xdelta3`:
 
-**Credits:** miraspectum, julescules, the PPSSPP/libkirk contributors.
+```sh
+xdelta3 -d -s "PhotoKano (Japan).iso" "PhotoKano-PSP-Fansub-Edition-Beta1.xdelta" "PhotoKano-English.iso"
+```
+
+Open the new ISO in PPSSPP or on a PSP set up to run your own dumps.
+
+## Beta notes
+
+Not all routes have been playtested. The highlight on four-line backlog entries may not cover the full entry, but the text is still selectable. If you hit a problem, [open an issue](https://github.com/daneekaexe/photokano-psp-fansub-edition/issues) with the scene, platform, and a screenshot if possible.
+
+**Credits:** [miraspectum](https://github.com/miraspectum/PhotoKano-Kiss), [julescules](https://git.mitgai.net/julescules/photokano-psp-chs/blob/master/README.md), and the [PPSSPP](https://github.com/hrydgard/ppsspp)/libkirk contributors.
