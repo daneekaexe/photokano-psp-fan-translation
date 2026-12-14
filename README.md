@@ -1,5 +1,4 @@
-# PhotoKano PSP: Fansub Edition
-
+# PhotoKano PSP: Fan Translation Project
 An unofficial, AI-assisted English fan translation of the original **PhotoKano** for PlayStation Portable.
 
 **[Download Public Beta 1](https://github.com/daneekaexe/photokano-psp-fansub-edition/releases/tag/v0.1.0-beta.1)** · Xdelta patch only. No game files included.
