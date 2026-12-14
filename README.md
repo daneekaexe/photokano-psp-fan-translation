@@ -8,6 +8,13 @@ An unofficial, AI-assisted English patch for the original PSP game, in an old-sc
 
 Story dialogue and choices, menus, graphical UI, and hints. The original Japanese voices are unchanged.
 
+
+## Translation style
+
+The dialogue takes its cues from old-school anime fansubs. Kanon still calls her brother Nii-yan, and characters keep honorifics like -sensei. The English stays close to the Japanese, including the pauses and odd turns of phrase that give each character their voice.
+The dialogue box uses a smaller font and tighter spacing to fit up to four lines instead of the original three, so longer exchanges have room without having to cut the wording just to fit.
+
+
 ## How to patch
 
 Use a clean Japanese PSP ISO: **ULJS-00378, v1.03**.  
