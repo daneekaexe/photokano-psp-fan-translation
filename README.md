@@ -18,20 +18,20 @@ The translation follows an old-school anime fansub style. Dialogue stays close t
 | | Requirement |
 |---|---|
 | Source | Clean Japanese PSP ISO, **ULJS-00378, v1.03** |
-| Patch | `PhotoKano-PSP-Fansub-Edition-Beta1.xdelta` |
+| Patch | `PhotoKano-PSP-Beta2.xdelta` |
 | Reference SHA-1 | [`af4a5624ef467328866b8998bdc968c50ac2e574`](https://titlescreen.org/release/rw21df03/photokano) |
 
 Download the xdelta file from [Releases](../../releases). In your xdelta patcher, select the clean ISO as the **source** and save the result as a **new ISO**. Alternatively, use `xdelta3`:
 
 ```sh
-xdelta3 -d -s "PhotoKano (Japan).iso" "PhotoKano-PSP-Fansub-Edition-Beta1.xdelta" "PhotoKano-English.iso"
+xdelta3 -d -s "PhotoKano (Japan).iso" "PhotoKano-PSP-Beta2.xdelta" "PhotoKano-English.iso"
 ```
 
 Open the patched ISO in **PPSSPP** or on a **PSP** set up to run your own dumps.
 
 ## Testing and known issues
 
-The released xdelta was applied to a clean ISO. The result matched the intended Beta 1 build byte for byte. The translation has been playtested in PPSSPP and on PSP hardware, but not every route has been tested to completion.
+The released xdelta was applied to a clean ISO. The result matched the intended Beta 2 build byte for byte. The translation has been playtested in PPSSPP and on PSP hardware, but not every route has been tested to completion.
 
 - The backlog highlight may not cover all four lines of a longer entry.
 - Some system messages may still appear in Japanese.
