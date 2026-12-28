@@ -31,7 +31,7 @@ Open the patched ISO in **PPSSPP** or on a **PSP** set up to run your own dumps.
 
 ## Testing and known issues
 
-The released xdelta was applied to a clean ISO. The result matched the intended Beta 2 build byte for byte. The translation has been playtested in PPSSPP and on PSP hardware, but not every route has been tested to completion.
+The released xdelta was applied to a clean ISO. The result matched the intended Beta 3 build byte for byte. The translation has been playtested in PPSSPP and on PSP hardware, but not every route has been tested to completion.
 
 - The backlog highlight may not cover all four lines of a longer entry.
 - Some system messages may still appear in Japanese.
