@@ -18,7 +18,7 @@ The translation follows an old-school anime fansub style. Dialogue stays close t
 | | Requirement |
 |---|---|
 | Source | Clean Japanese PSP ISO, **ULJS-00378, v1.03** |
-| Patch | `PhotoKano-PSP-Beta2.xdelta` |
+| Patch | `PhotoKano-PSP-Beta3.xdelta` |
 | Reference SHA-1 | [`af4a5624ef467328866b8998bdc968c50ac2e574`](https://titlescreen.org/release/rw21df03/photokano) |
 
 Download the xdelta file from [Releases](../../releases). In your xdelta patcher, select the clean ISO as the **source** and save the result as a **new ISO**. Alternatively, use `xdelta3`:
