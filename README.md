@@ -24,7 +24,7 @@ The translation follows an old-school anime fansub style. Dialogue stays close t
 Download the xdelta file from [Releases](../../releases). In your xdelta patcher, select the clean ISO as the **source** and save the result as a **new ISO**. Alternatively, use `xdelta3`:
 
 ```sh
-xdelta3 -d -s "PhotoKano (Japan).iso" "PhotoKano-PSP-Beta2.xdelta" "PhotoKano-English.iso"
+xdelta3 -d -s "PhotoKano (Japan).iso" "PhotoKano-PSP-Beta3.xdelta" "PhotoKano-English.iso"
 ```
 
 Open the patched ISO in **PPSSPP** or on a **PSP** set up to run your own dumps.
